@@ -1,13 +1,20 @@
 {
-  "name": "neon-snake",
+  "name": "vsnake",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "A browser-based Snake game built with JavaScript and Express.js featuring responsive gameplay and retro arcade-inspired visuals.",
+  "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node server.js"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "snake-game",
+    "javascript",
+    "express",
+    "html5",
+    "arcade-game",
+    "browser-game"
+  ],
+  "author": "Ridam Rabi Das",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {

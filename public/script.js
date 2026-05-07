@@ -121,6 +121,7 @@
     }
 
     function handleKeyDown(e) {
+        e.preventDefault();
         switch (e.keyCode) {
             case 37: // Left
                 if (dx === 1) break;
